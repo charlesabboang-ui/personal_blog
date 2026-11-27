@@ -18,6 +18,69 @@ const REFS = [
  {key:"kemajou",text:"T. Kemajou Mbiakop and C. Abboang Aveved, Torse-forming vector fields and normalized null hypersurfaces, International Journal of Maps in Mathematics 9(1) (2026), 160–180.",url:"https://simadp.com/journalmim/article/view/429"}
 ];
 const POSTS = [
+  {id:"the-geometry-of-desk-lamps",cat:"life",date:"2026-11-27",
+   en:{title:"The Geometry of Desk Lamps",body:[
+      "There is a particular hour in the evening when the large windows of the study room stop reflecting the outside world and begin to mirror only the interior. At that moment, everyone adjusts their desk lamp by a fraction of an inch, creating small, private islands of illumination.",
+      "As a student absorbed in mathematics, I find myself paying more attention to the angle of the arm and the spread of the light than to the papers underneath. A good joint allows for smooth rotation, minimizing shadows right where the pen meets the page. Poorly tightened screws cause the shade to droop slowly, dragging the focus down by degrees until you are squinting.",
+      "It is a modest machinery, but it dictates the rhythm of long sessions. You tilt the metal cone away from your eyes, trapping the glare just out of sight, and wonder briefly if anyone else is noticing the geometry of their own immediate circle."
+   ]},
+   fr:{title:"La géométrie des lampes de bureau",body:[
+      "Il est une heure précise le soir où les grandes fenêtres de la salle d'étude cessent de refléter le monde extérieur pour ne plus renvoyer que l'intérieur. À cet instant précis, chacun ajuste sa lampe de bureau d'un pouce, créant de petits îlots de lumière isolés.",
+      "En tant qu'étudiant absorbé par les mathématiques, j'en viens à prêter plus d'attention à l'angle du bras articulé et à la diffusion de la lumière qu'aux feuilles posées en dessous. Une bonne articulation permet une rotation fluide, réduisant les ombres juste là où la plume touche la page. Des vis mal serrées font pencher l'abat-jour par degrés, entraînant le regard vers le bas jusqu'à ce qu'on plisse les yeux.",
+      "C'est un mécanisme modeste, mais il dicte le rythme des longues séances de travail. On incline le cône en métal pour détourner l'éclat de ses yeux, gardant le reflet juste hors du champ de vision, tout en se demandant un instant si d'autres remarquent la géométrie de leur propre cercle."
+   ]}},
+  {id:"extreme-value-theorem-compact-sets",cat:"maths",date:"2026-11-27",
+   en:{title:"The Extreme Value Theorem on Compact Sets",body:[
+      "H:Introduction",
+      "In real analysis, one of the most fundamental properties of continuous functions defined on compact metric spaces is their ability to attain absolute maximum and minimum values. This property, commonly known as the Extreme Value Theorem, guarantees that optimization problems over compact domains are well-posed, provided the objective function is continuous.",
+      "H:Setting and Definitions",
+      "Let \\((X, d)\\) be a metric space. A subset \\(K \\subseteq X\\) is said to be compact if every open cover of \\(K\\) contains a finite subcover, or equivalently in metric spaces, if \\(K\\) is sequentially compact (every sequence in \\(K\\) has a subsequence converging to a point in \\(K\\)). Let \\(f: K \\to \\mathbb{R}\\) be a function mapping the metric space into the real numbers.",
+      "H:Theorem",
+      "Let \\((X, d)\\) be a metric space, let \\(K \\subseteq X\\) be a non-empty compact subset, and let \\(f: K \\to \\mathbb{R}\\) be a continuous function. Then \\(f\\) is bounded above and below on \\(K\\), and there exist points \\(p, q \\in K\\) such that \\(f(p) = \\sup_{x \\in K} f(x)\\) and \\(f(q) = \\inf_{x \\in K} f(x)\\).",
+      "H:Proof",
+      "Proof. Let us first prove that \\(f\\) is bounded above on \\(K\\). Suppose for the sake of contradiction that \\(f\\) is not bounded above on \\(K\\). Then for every natural number \\(n \\in \\mathbb{N}\\), there exists a point \\(x_n \\in K\\) such that \\(f(x_n) > n\\).",
+      "Since the subset \\(K\\) is compact, the sequence \\((x_n)_{n=1}^\\infty\\) in \\(K\\) must possess a convergent subsequence \\((x_{n_k})_{k=1}^\\infty\\) whose limit, say \\(p\\), belongs to \\(K\\) because \\(K\\) is closed in \\(X\\).",
+      "Because the function \\(f: K \\to \\mathbb{R}\\) is continuous at \\(p\\), the sequence of real numbers \\(f(x_{n_k})\\) must converge to \\(f(p)\\) as \\(k \\to \\infty\\). However, by construction, we have \\(f(x_{n_k}) > n_k\\) for every \\(k\\), which implies that \\(\\lim_{k \\to \\infty} f(x_{n_k}) = +\\infty\\). This contradicts the fact that \\(f(p)\\) is a finite real number.",
+      "Thus, \\(f\\) must be bounded above on \\(K\\). Let \\(M = \\sup_{x \\in K} f(x)\\). Since \\(f\\) is bounded above, \\(M\\) is a well-defined real number.",
+      "By the definition of the supremum, for every natural number \\(n \\in \\mathbb{N}\\), there exists a point \\(p_n \\in K\\) such that \\(M - \\frac{1}{n} < f(p_n) \\le M\\).",
+      "Using the compactness of \\(K\\), the sequence \\((p_n)_{n=1}^\\infty\\) has a subsequence \\((p_{n_k})_{k=1}^\\infty\\) converging to some point \\(p \\in K\\). By the continuity of \\(f\\) at \\(p\\), we obtain \\(\\lim_{k \\to \\infty} f(p_{n_k}) = f(p)\\).",
+      "Taking the limit as \\(k \\to \\infty\\) in the inequality \\(M - \\frac{1}{n_k} < f(p_{n_k}) \\le M\\), we conclude by the squeeze theorem that \\(f(p) = M\\). Therefore, \\(f\\) attains its supremum at \\(p\\).",
+      "The proof for the infimum is entirely analogous by considering the function \\(-f\\). \\square",
+      "H:Example",
+      "Consider the metric space \\(\\mathbb{R}\\) with the standard Euclidean metric, the subset \\(K = [0, 1]\\), which is compact, and the function \\(f: [0, 1] \\to \\mathbb{R}\\_ defined by \\(f(x) = x^2 - 2x + 3\\). Let us verify the Extreme Value Theorem explicitly.",
+      "First, we check the derivative of \\(f\\) to find critical points: \\(f'(x) = 2x - 2\\). Setting \\(f'(x) = 0\\) yields the critical number \\(x = 1\\).",
+      "We evaluate \\(f\\) at the critical point and at the boundary points of the compact interval \\([0, 1]\\): at \\(x = 0\\), \\(f(0) = 0^2 - 2(0) + 3 = 3\\); at \\(x = 1\\), \\(f(1) = 1^2 - 2(1) + 3 = 2\\).",
+      "Comparing these values, the maximum value on \\([0, 1]\\) is \\(3\\), attained at \\(x = 0\\), and the minimum value is \\(2\\), attained at \\(x = 1\\). Both extreme values are attained within \\(K\\), as guaranteed by the theorem.",
+      "H:Exercises",
+      "1. Let \\(K = (0, 1)\\) with the standard Euclidean metric, and let \\(f: (0, 1) \\to \\mathbb{R}\\) be defined by \\(f(x) = \\frac{1}{x}\\). Show that \\(f\\) is continuous on \\(K\\), but explain why the Extreme Value Theorem fails for this set and function.",
+      "2. Let \\(K = [0, 2]\\) and let \\(f: [0, 2] \\to \\mathbb{R}\\) be defined by \\(f(x) = x^3 - 3x + 1\\). Determine the absolute maximum and minimum values of \\(f\\) on \\(K\\) and identify the points in \\(K\\) where they are attained."
+   ]},
+   fr:{title:"Le théorème des valeurs extrêmes sur les ensembles compacts",body:[
+      "H:Introduction",
+      "En analyse réelle, l'une des propriétés les plus fondamentales des fonctions continues définies sur des espaces métriques compacts est leur aptitude à atteindre des valeurs maximales et minimales absolues. Cette propriété, communément appelée le théorème des valeurs extrêmes, garantit que les problèmes d'optimisation sur des domaines compacts sont bien posés, pour peu que la fonction objective soit continue.",
+      "H:Setting and Definitions",
+      "Soit \\((X, d)\\) un espace métrique. Un sous-ensemble \\(K \\subseteq X\\) est dit compact si tout recouvrement ouvert de \\(K\\) contient un sous-recouvrement fini, ou de manière équivalente dans les espaces métriques, si \\(K\\) est séquentiellement compact (toute suite de \\(K\\) possède une sous-suite convergeant vers un point de \\(K\\)). Soit \\(f: K \\to \\mathbb{R}\\) une fonction associant à l'espace métrique des nombres réels.",
+      "H:Theorem",
+      "Soit \\((X, d)\\) un espace métrique, soit \\(K \\subseteq X\\) un sous-ensemble compact non vide, et soit \\(f: K \\to \\mathbb{R}\\) une fonction continue. Alors \\(f\\) est bornée supérieurement et inférieurement sur \\(K\\), et il existe des points \\(p, q \\in K\\) tels que \\(f(p) = \\sup_{x \\in K} f(x)\\) et \\(f(q) = \\inf_{x \\in K} f(x)\\).",
+      "H:Proof",
+      "Preuve. Prouvons d'abord que \\(f\\) est bornée supérieurement sur \\(K\\). Supposons par l'absurde que \\(f\\) ne soit pas bornée supérieurement sur \\(K\\). Alors pour chaque nombre entier \\(n \\in \\mathbb{N}\\), il existe un point \\(x_n \\in K\\) tel que \\(f(x_n) > n\\).",
+      "Puisque le sous-ensemble \\(K\\) est compact, la suite \\((x_n)_{n=1}^\\infty\\) dans \\(K\\) doit posséder une sous-suite convergente \\((x_{n_k})_{k=1}^\\infty\\) dont la limite, disons \\(p\\), appartient à \\(K\\) car \\(K\\) est fermé dans \\(X\\).",
+      "Parce que la fonction \\(f: K \\to \\mathbb{R}\\) est continue en \\(p\\), la suite de nombres réels \\(f(x_{n_k})\\) doit converger vers \\(f(p)\\) lorsque \\(k \\to \\infty\\). Cependant, par construction, nous avons \\(f(x_{n_k}) > n_k\\) pour tout \\(k\\), ce qui implique que \\(\\lim_{k \\to \\infty} f(x_{n_k}) = +\\infty\\). Cela contredit le fait que \\(f(p)\\) est un nombre réel fini.",
+      "Ainsi, \\(f\\) doit être bornée supérieurement sur \\(K\\). Posons \\(M = \\sup_{x \\in K} f(x)\\). Puisque \\(f\\) est bornée supérieurement, \\(M\\) est un nombre réel bien défini.",
+      "Par la définition du suprémum, pour chaque nombre entier \\(n \\in \\mathbb{N}\\), il existe un point \\(p_n \\in K\\) tel que \\(M - \\frac{1}{n} < f(p_n) \\le M\\).",
+      "En utilisant la compacité de \\(K\\), la suite \\((p_n)_{n=1}^\\infty\\) possède une sous-suite \\((p_{n_k})_{k=1}^\\infty\\) convergeant vers un certain point \\(p \\in K\\). Par la continuité de \\(f\\) en \\(p\\), nous obtenons \\(\\lim_{k \\to \\infty} f(p_{n_k}) = f(p)\\).",
+      "En prenant la limite lorsque \\(k \\to \\infty\\) dans l'inégalité \\(M - \\frac{1}{n_k} < f(p_{n_k}) \\le M\\), nous concluons par le théorème des gendarmes que \\(f(p) = M\\). Par conséquent, \\(f\\) atteint son suprémum en \\(p\\).",
+      "La preuve pour l'infimum est entièrement analogue en considérant la fonction \\(-f\\). \\square",
+      "H:Example",
+      "Considérons l'espace métrique \\(\\mathbb{R}\\) muni de la métrique euclidienne usuelle, le sous-ensemble \\(K = [0, 1]\\), qui est compact, et la fonction \\(f: [0, 1] \\to \\mathbb{R}\\) définie par \\(f(x) = x^2 - 2x + 3\\). Vérifions explicitement le théorème des valeurs extrêmes.",
+      "Premièrement, nous calculons la dérivée de \\(f\\) pour trouver les points critiques : \\(f'(x) = 2x - 2\\). Poser \\(f'(x) = 0\\) donne le nombre critique \\(x = 1\\).",
+      "Nous évaluons \\(f\\) au point critique et aux points frontières de l'intervalle compact \\([0, 1]\\) : en \\(x = 0\\), \\(f(0) = 0^2 - 2(0) + 3 = 3\\) ; en \\(x = 1\\), \\(f(1) = 1^2 - 2(1) + 3 = 2\\).",
+      "En comparant ces valeurs, la valeur maximale sur \\([0, 1]\\) est \\(3\\), atteinte en \\(x = 0\\), et la valeur minimale est \\(2\\), atteinte en \\(x = 1\\). Les deux valeurs extrêmes sont atteintes dans \\(K\\), comme le garantit le théorème.",
+      "H:Exercises",
+      "1. Soit \\(K = (0, 1)\\) muni de la métrique euclidienne usuelle, et soit \\(f: (0, 1) \\to \\mathbb{R}\\) définie par \\(f(x) = \\frac{1}{x}\\). Montrez que \\(f\\) est continue sur \\(K\\), mais expliquez pourquoi le théorème des valeurs extrêmes échoue pour cet ensemble et cette fonction.",
+      "2. Soit \\(K = [0, 2]\\) et soit \\(f: [0, 2] \\to \\mathbb{R}\\) définie par \\(f(x) = x^3 - 3x + 1\\). Déterminez les valeurs maximales et minimales absolues de \\(f\\) sur \\(K\\) et identifiez les points de \\(K\\) où elles sont atteintes."
+   ]}},
+
   {id:"the-coat-rack-in-november",cat:"life",date:"2026-11-19",
    en:{title:"The Coat Rack in November",body:[
       "Back home, a coat rack is something you mostly see in old administrative offices, usually holding nothing more than an umbrella or a light jacket forgotten during the rainy season. In Trieste, by mid-November, the rack standing outside the lecture room becomes the most crowded piece of furniture on campus.",
