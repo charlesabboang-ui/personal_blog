@@ -18,6 +18,65 @@ const REFS = [
  {key:"kemajou",text:"T. Kemajou Mbiakop and C. Abboang Aveved, Torse-forming vector fields and normalized null hypersurfaces, International Journal of Maps in Mathematics 9(1) (2026), 160–180.",url:"https://simadp.com/journalmim/article/view/429"}
 ];
 const POSTS = [
+  {id:"the-sound-of-radiators-in-winter",cat:"life",date:"2026-11-28",
+   en:{title:"The Sound of Radiators in Winter",body:[
+      "There is a particular rhythm to a room when the heating finally clicks on for the season. It starts with a faint metallic ping, like a distant pebble hitting a pipe, followed by a steady, low-frequency hum that settles into the background of the evening.",
+      "Sitting at a desk with loose sheets of scratch paper, trying to recall the exact steps of a proof, this mechanical pulse becomes the roommate you never asked for. It keeps its own hours and ignores boundary lines between departments.",
+      "Back home, the ambient noise of the night was different—broader, softer, filled with distant rustling trees and the hum of insects. Here, the winter soundtrack is entirely manufactured by cast iron and hot water.",
+      "You notice it most when the chalkboard markers stop squeaking and the building quiets down. You wait for a pause in the metallic clicking, but it just keeps going, keeping watch over equations that refuse to balance."
+   ]},
+   fr:{title:"Le bruit des radiateurs en hiver",body:[
+      "Il y a un rythme particulier dans une pièce quand le chauffage se met enfin en marche pour la saison. Cela commence par un léger tintement métallique, semblable au choc lointain d'un caillou contre un tuyau, suivi d'un bourdonnement régulier et sourd qui s'installe dans le décor de la soirée.",
+      "Assis à un bureau encombré de feuilles de brouillon, essayant de reconstituer les étapes exactes d'une démonstration, cette pulsation mécanique devient le colocataire dont on n'a jamais voulu. Il garde ses propres horaires et ignore les frontières entre les disciplines.",
+      "Là-bas, le bruit de fond de la nuit était différent — plus vaste, plus feutré, fait de bruissements de feuillage et de murmures lointains. Ici, la bande sonore de l'hiver est entièrement fabriquée en fonte et en eau chaude.",
+      "On le remarque surtout lorsque les craies cessent de crisser sur le tableau et que le bâtiment s'apaise. On attend une accalmie dans les clics métalliques, mais ils continuent, veillant en silence sur des équations qui refusent de se résoudre."
+   ]}},
+  {id:"integration-by-parts-for-riemann-stieltjes-integrals",cat:"maths",date:"2026-11-28",
+   en:{title:"Integration by Parts for Riemann-Stieltjes Integrals",body:[
+      "Here in Trieste, as the autumn rain sweeps across the Adriatic and chills the stone benches outside the ICTP lecture halls, mathematics offers a warm and reliable refuge. Today we examine a fundamental property of the Riemann-Stieltjes integral: the integration by parts formula.",
+      "H:Setting",
+      "Let $a$ and $b$ be real numbers with $a < b$. Let $f, g: [a, b] \\to \\mathbb{R}$ be real-valued functions. We recall that the Riemann-Stieltjes integral of $f$ with respect to $g$ over $[a, b]$, denoted by EQ:$$\\int_{a}^{b} f(x) \\, \\mathrm{d}g(x)$$, exists if there is a real number $I$ such that for every $\\epsilon > 0$ there exists a partition $P$ of $[a, b]$ for which the Riemann-Stieltjes sum satisfies $|S(P, f, g) - I| < \\epsilon$ for all refinements of $P$.",
+      "H:Theorem",
+      "Let $f, g: [a, b] \\to \\mathbb{R}$. If $f$ is integrable with respect to $g$ on $[a, b]$, then $g$ is integrable with respect to $f$ on $[a, b]$, and EQ:$$\\int_{a}^{b} f(x) \\, \\mathrm{d}g(x) + \\int_{a}^{b} g(x) \\, \\mathrm{d}f(x) = f(b)g(b) - f(a)g(a)$$.",
+      "H:Proof",
+      "Proof. Let $P = \\{x_0, x_1, \\dots, x_n\\}$ be any partition of $[a, b]$, where $a = x_0 < x_1 < \\dots < x_n = b$. We can rewrite the boundary term $f(b)g(b) - f(a)g(a)$ using a telescoping sum: EQ:$$f(b)g(b) - f(a)g(a) = \\sum_{i=1}^{n} \\big[ f(x_i)g(x_i) - f(x_{i-1})g(x_{i-1}) \\big]$$.",
+      "By adding and subtracting terms inside the sum, we find that EQ:$$f(b)g(b) - f(a)g(a) = \\sum_{i=1}^{n} f(x_i)[g(x_i) - g(x_{i-1})] + \\sum_{i=1}^{n} g(x_{i-1})[f(x_i) - f(x_{i-1})]$$.",
+      "Let us choose intermediate evaluation points $t_i \\in [x_{i-1}, x_i]$. The first sum on the right-hand side is precisely a Riemann-Stieltjes sum for the integral of $f$ with respect to $g$. By adjusting the choice of sample points and working with upper and lower sums or sequences of partitions whose mesh tends to zero, the existence of the integral of $f$ with respect to $g$ guarantees the existence of the integral of $g$ with respect to $f$. Taking the limit as the mesh of the partition tends to zero yields EQ:$$f(b)g(b) - f(a)g(a) = \\int_{a}^{b} f(x) \\, \\mathrm{d}g(x) + \\int_{a}^{b} g(x) \\, \\mathrm{d}f(x)$$.",
+      "Rearranging terms gives the desired identity. $\\square$",
+      "H:Example",
+      "Let $a = 0$ and $b = 1$. Let $f(x) = x$ and $g(x) = x^2$ for all $x \\in [0, 1]$. Both functions are continuous and hence of bounded variation, so their Riemann-Stieltjes integrals exist. Let us compute both sides of the integration by parts formula independently to verify it.",
+      "First, for the right-hand side, we have $f(1)g(1) - f(0)g(0) = (1)(1) - (0)(0) = 1$.",
+      "Next, let us compute the first integral directly using the definition or properties of continuous integrands. Since $g$ is continuously differentiable, $\\mathrm{d}g(x) = 2x \\, \\mathrm{d}x$. Thus EQ:$$\\int_{0}^{1} f(x) \\, \\mathrm{d}g(x) = \\int_{0}^{1} x (2x \\, \\mathrm{d}x) = \\int_{0}^{1} 2x^2 \\, \\mathrm{d}x = \\left[ \\frac{2}{3}x^3 \\right]_{0}^{1} = \\frac{2}{3}$$.",
+      "Now let us compute the second integral. Here $f(x) = x$, so $\\mathrm{d}f(x) = \\mathrm{d}x$. Thus EQ:$$\\int_{0}^{1} g(x) \\, \\mathrm{d}f(x) = \\int_{0}^{1} x^2 \\, \\mathrm{d}x = \\left[ \\frac{1}{3}x^3 \\right]_{0}^{1} = \\frac{1}{3}$$.",
+      "Summing the two integrals gives EQ:$$\\frac{2}{3} + \\frac{1}{3} = 1$$.",
+      "This matches our calculation of $f(1)g(1) - f(0)g(0) = 1$, verifying the formula for this choice of functions.",
+      "H:Exercises",
+      "1. Let $f(x) = e^x$ and $g(x) = e^{-x}$ on $[0, 1]$. Evaluate both integrals $\\int_{0}^{1} f \\, \\mathrm{d}g$ and $\\int_{0}^{1} g \\, \\mathrm{d}f$ and verify the integration by parts formula.",
+      "2. Let $f(x) = x^2$ and let $g(x)$ be the step function defined by $g(x) = 0$ for $x \\in [0, 1)$ and $g(1) = 1$. Compute $\\int_{0}^{1} f \\, \\mathrm{d}g$ and use integration by parts to evaluate $\\int_{0}^{1} g \\, \\mathrm{d}f$."
+   ]},
+   fr:{title:"Intégration par parties pour les intégrales de Riemann-Stieltjes",body:[
+      "Ici à Trieste, alors que la pluie d'automne balaie l'Adriatique et rafraîchit les bancs de pierre devant les amphithéâtres du ICTP, les mathématiques offrent un refuge chaleureux et sûr. Nous examinons aujourd'hui une propriété fondamentale de l'intégrale de Riemann-Stieltjes : la formule d'intégration par parties.",
+      "H:Setting",
+      "Soient $a$ et $b$ des nombres réels tels que $a < b$. Soient $f, g: [a, b] \\to \\mathbb{R}$ des fonctions à valeurs réelles. Nous rappelons que l'intégrale de Riemann-Stieltjes de $f$ par rapport à $g$ sur $[a, b]$, notée EQ:$$\\int_{a}^{b} f(x) \\, \\mathrm{d}g(x)$$, existe s'il existe un nombre réel $I$ tel que pour tout $\\epsilon > 0$ il existe une subdivision $P$ de $[a, b]$ pour laquelle la somme de Riemann-Stieltjes satisfait $|S(P, f, g) - I| < \\epsilon$ pour tout raffinement de $P$.",
+      "H:Theorem",
+      "Soient $f, g: [a, b] \\to \\mathbb{R}$. Si $f$ est intégrable par rapport à $g$ sur $[a, b]$, alors $g$ est intégrable par rapport à $f$ sur $[a, b]$, et EQ:$$\\int_{a}^{b} f(x) \\, \\mathrm{d}g(x) + \\int_{a}^{b} g(x) \\, \\mathrm{d}f(x) = f(b)g(b) - f(a)g(a)$$.",
+      "H:Proof",
+      "Preuve. Soit $P = \\{x_0, x_1, \\dots, x_n\\}$ une subdivision quelconque de $[a, b]$, où $a = x_0 < x_1 < \\dots < x_n = b$. Nous pouvons réécrire le terme de bord $f(b)g(b) - f(a)g(a)$ en utilisant une somme télescopique : EQ:$$f(b)g(b) - f(a)g(a) = \\sum_{i=1}^{n} \\big[ f(x_i)g(x_i) - f(x_{i-1})g(x_{i-1}) \\big]$$.",
+      "En ajoutant et en retranchant des termes à l'intérieur de la somme, nous trouvons que EQ:$$f(b)g(b) - f(a)g(a) = \\sum_{i=1}^{n} f(x_i)[g(x_i) - g(x_{i-1})] + \\sum_{i=1}^{n} g(x_{i-1})[f(x_i) - f(x_{i-1})]$$.",
+      "Choisissons des points d'évaluation intermédiaires $t_i \\in [x_{i-1}, x_i]$. La première somme du membre de droite est précisément une somme de Riemann-Stieltjes pour l'intégrale de $f$ par rapport à $g$. En ajustant le choix des points échantillons et en travaillant avec des sommes supérieures et inférieures ou des suites de subdivisions dont le pas tend vers zéro, l'existence de l'intégrale de $f$ par rapport à $g$ garantit l'existence de l'intégrale de $g$ par rapport à $f$. En passant à la limite lorsque le pas de la subdivision tend vers zéro, on obtient EQ:$$f(b)g(b) - f(a)g(a) = \\int_{a}^{b} f(x) \\, \\mathrm{d}g(x) + \\int_{a}^{b} g(x) \\, \\mathrm{d}f(x)$$.",
+      "En réarrangeant les termes, on obtient l'identité souhaitée. $\\square$",
+      "H:Example",
+      "Soient $a = 0$ et $b = 1$. Soient $f(x) = x$ et $g(x) = x^2$ pour tout $x \\in [0, 1]$. Les deux fonctions sont continues et par conséquent à variation bornée, de sorte que leurs intégrales de Riemann-Stieltjes existent. Calculons les deux membres de la formule d'intégration par parties de manière indépendante pour la vérifier.",
+      "D'abord, pour le membre de droite, nous avons $f(1)g(1) - f(0)g(0) = (1)(1) - (0)(0) = 1$.",
+      "Ensuite, calculons la première intégrale directement en utilisant la définition ou les propriétés des intégrands continus. Puisque $g$ est continûment dérivable, $\\mathrm{d}g(x) = 2x \\, \\mathrm{d}x$. Ainsi EQ:$$\\int_{0}^{1} f(x) \\, \\mathrm{d}g(x) = \\int_{0}^{1} x (2x \\, \\mathrm{d}x) = \\int_{0}^{1} 2x^2 \\, \\mathrm{d}x = \\left[ \\frac{2}{3}x^3 \\right]_{0}^{1} = \\frac{2}{3}$$.",
+      "Calculons maintenant la seconde intégrale. Ici $f(x) = x$, donc $\\mathrm{d}f(x) = \\mathrm{d}x$. Ainsi EQ:$$\\int_{0}^{1} g(x) \\, \\mathrm{d}f(x) = \\int_{0}^{1} x^2 \\, \\mathrm{d}x = \\left[ \\frac{1}{3}x^3 \\right]_{0}^{1} = \\frac{1}{3}$$.",
+      "La somme des deux intégrales donne EQ:$$\\frac{2}{3} + \\frac{1}{3} = 1$$.",
+      "Cela coïncide avec notre calcul de $f(1)g(1) - f(0)g(0) = 1$, ce qui vérifie la formule pour ce choix de fonctions.",
+      "H:Exercises",
+      "1. Soient $f(x) = e^x$ et $g(x) = e^{-x}$ sur $[0, 1]$. Évaluez les deux intégrales $\\int_{0}^{1} f \\, \\mathrm{d}g$ et $\\int_{0}^{1} g \\, \\mathrm{d}f$ et vérifiez la formule d'intégration par parties.",
+      "2. Soit $f(x) = x^2$ et soit $g(x)$ la fonction en escalier définie par $g(x) = 0$ pour $x \\in [0, 1)$ et $g(1) = 1$. Calculez $\\int_{0}^{1} f \\, \\mathrm{d}g$ et utilisez l'intégration par parties pour évaluer $\\int_{0}^{1} g \\, \\mathrm{d}f$."
+   ]}},
+
   {id:"the-geometry-of-desk-lamps",cat:"life",date:"2026-11-27",
    en:{title:"The Geometry of Desk Lamps",body:[
       "There is a particular hour in the evening when the large windows of the study room stop reflecting the outside world and begin to mirror only the interior. At that moment, everyone adjusts their desk lamp by a fraction of an inch, creating small, private islands of illumination.",
