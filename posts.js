@@ -18,6 +18,48 @@ const REFS = [
  {key:"kemajou",text:"T. Kemajou Mbiakop and C. Abboang Aveved, Torse-forming vector fields and normalized null hypersurfaces, International Journal of Maps in Mathematics 9(1) (2026), 160–180.",url:"https://simadp.com/journalmim/article/view/429"}
 ];
 const POSTS = [
+  {id:"open-mapping-theorem",cat:"maths",date:"2026-12-02",
+   en:{title:"The Open Mapping Theorem in Banach Spaces",body:[
+      "This post is authored by Charles Abboang, new Diploma student at ICTP in Trieste, Italy, as part of our rigorous mathematics series.",
+      "H:Introduction",
+      "In functional analysis, the open mapping theorem is one of the foundational pillars alongside the Hahn-Banach theorem and the uniform boundedness principle. It states that a continuous linear surjective operator between Banach spaces is necessarily an open map. The proof relies heavily on the Baire category theorem, highlighting how topological completeness interacts with algebraic linear structure.",
+      "H:Setting",
+      "Let $X$ and $Y$ be Banach spaces over the real or complex field $\\mathbb{K}$. Let $T: X \\to Y$ be a bounded (i.e., continuous) linear operator. We denote the open ball of radius $r > 0$ centered at $x \\in X$ by $B_X(x, r)$, and similarly $B_Y(y, r)$ in $Y$.",
+      "H:Definitions",
+      "A mapping $T: X \\to Y$ between topological spaces is called an open map if for every open set $U \\subset X$, the image $T(U)$ is an open subset of $Y$.",
+      "H:Theorem",
+      "Let $X$ and $Y$ be Banach spaces and let $T: X \\to Y$ be a continuous linear operator. If $T$ is surjective, then $T$ is an open map.",
+      "H:Proof",
+      "Proof. We first show that the image of the open unit ball $B_X(0, 1)$ in $X$ contains an open neighborhood of the origin in $Y$. Let $B_X = B_X(0, 1)$ and $B_Y = B_Y(0, 1)$. Since $T$ is surjective, we have $Y = \\bigcup_{n=1}^\\infty n T(B_X)$. By the Baire category theorem, since $Y$ is a complete metric space, at least one of the closed sets $\\overline{n T(B_X)}$ must have a non-empty interior. By scaling, the closure $\\overline{T(B_X)}$ has non-empty interior. Thus, there exist $y_0 \\in Y$ and $r > 0$ such that $B_Y(y_0, r) \\subset \\overline{T(B_X)}$.",
+      "By symmetry of the unit ball, $B_Y(-y_0, r) \\subset \\overline{T(-B_X)} = \\overline{T(B_X)}$. Since $\\overline{T(B_X)}$ is convex, we obtain $B_Y(0, r) \\subset \\overline{T(B_X)}$. Let $y \\in B_Y(0, r)$. Then $y \\in \\overline{T(B_X)}$, so there exists $x_1 \\in B_X$ such that $||y - T(x_1)|| < r/2$. Continuing inductively, for each $k \\ge 1$, we can find $x_{k+1} \\in B_X(0, 2^{-k})$ such that $||y - T(x_1 + \\dots + x_{k+1})|| < r 2^{-k-1}$.",
+      "Define $x = \\sum_{k=1}^\\infty x_k$. Since $X$ is a Banach space and $\\sum ||x_k|| < \\sum 2^{1-k} < \\infty$, the series converges absolutely and hence converges in $X$. Moreover, $||x|| < \\sum_{k=1}^\\infty 2^{1-k} = 2$. By continuity of $T$, we have $T(x) = \\sum_{k=1}^\\infty T(x_k) = y$. Thus, $B_Y(0, r/2) \\subset T(B_X(0, 2))$, which proves that the image of any neighborhood of the origin contains a neighborhood of the origin in $Y$. For an arbitrary open set $U \\subset X$ and $x \\in U$, let $B_X(x, \\epsilon) \\subset U$. Then $T(U)$ contains $T(x) + T(B_X(0, \\epsilon))$, which is an open neighborhood of $T(x)$. Therefore, $T(U)$ is open. $\\square$",
+      "H:Example",
+      "Consider the identity operator $I: \\ell^2(\\mathbb{N}) \\to \\ell^2(\\mathbb{N})$. It is linear, bounded, and surjective. By the open mapping theorem, $I$ is an open map. Explicitly, if $U = \\{x \\in \\ell^2(\\mathbb{N}) : ||x||_2 < 1\\}$, then $I(U) = U$, which is open in $\\ell^2(\\mathbb{N})$. This is verified trivially since the image of an open ball under the identity is the exact same open ball.",
+      "H:Exercises",
+      "1. Let $X$ and $Y$ be Banach spaces and let $T: X \\to Y$ be a bounded linear bijection. Prove that the inverse operator $T^{-1}: Y \\to X$ is also bounded.",
+      "2. Give a counterexample showing that the completeness hypothesis on the domain space $X$ or codomain space $Y$ cannot be dropped if one wants the conclusion of the open mapping theorem to hold."
+   ]},
+   fr:{title:"Le théorème de l'application ouverte dans les espaces de Banach",body:[
+      "Cet article est rédigé par Charles Abboang, nouvel étudiant du diplôme à l'ICTP à Trieste, en Italie, dans le cadre de notre série de mathématiques rigoureuses.",
+      "H:Introduction",
+      "En analyse fonctionnelle, le théorème de l'application ouverte est l'un des piliers fondamentaux aux côtés du théorème de Hahn-Banach et du principe de bornitude uniforme. Il énonce qu'un opérateur linéaire continu et surjectif entre espaces de Banach est nécessairement une application ouverte. La preuve repose fondamentalement sur le théorème de la catégorie de Baire, illustrant comment la complétude topologique interagit avec la structure linéaire algébrique.",
+      "H:Setting",
+      "Soient $X$ et $Y$ des espaces de Banach sur le corps réel ou complexe $\\mathbb{K}$. Soit $T: X \\to Y$ un opérateur linéaire borné (c'est-à-dire continu). Nous notons $B_X(x, r)$ la boule ouverte de rayon $r > 0$ centrée en $x \\in X$, et de même $B_Y(y, r)$ dans $Y$.",
+      "H:Definitions",
+      "Une application $T: X \\to Y$ entre espaces topologiques est dite ouverte si, pour tout ensemble ouvert $U \\subset X$, l'image $T(U)$ est un sous-ensemble ouvert de $Y$.",
+      "H:Theorem",
+      "Soient $X$ et $Y$ des espaces de Banach et soit $T: X \\to Y$ un opérateur linéaire continu. Si $T$ est surjectif, alors $T$ est une application ouverte.",
+      "H:Proof",
+      "Preuve. Nous montrons d'abord que l'image de la boule unité ouverte $B_X(0, 1)$ dans $X$ contient un voisinage ouvert de l'origine dans $Y$. Soient $B_X = B_X(0, 1)$ et $B_Y = B_Y(0, 1)$. Puisque $T$ est surjectif, nous avons $Y = \\bigcup_{n=1}^\\infty n T(B_X)$. Par le théorème de la catégorie de Baire, puisque $Y$ est un espace métrique complet, l'un au moins des ensembles fermés $\\overline{n T(B_X)}$ doit posséder un intérieur non vide. Par homogénéité, l'adhérence $\\overline{T(B_X)}$ a un intérieur non vide. Ainsi, il existe $y_0 \\in Y$ et $r > 0$ tels que $B_Y(y_0, r) \\subset \\overline{T(B_X)}$.",
+      "Par symétrie de la boule unité, $B_Y(-y_0, r) \\subset \\overline{T(-B_X)} = \\overline{T(B_X)}$. Puisque $\\overline{T(B_X)}$ est convexe, nous obtenons $B_Y(0, r) \\subset \\overline{T(B_X)}$. Soit $y \\in B_Y(0, r)$. Alors $y \\in \\overline{T(B_X)}$, donc il existe $x_1 \\in B_X$ tel que $||y - T(x_1)|| < r/2$. En continuant par récurrence, pour chaque $k \\ge 1$, nous pouvons trouver $x_{k+1} \\in B_X(0, 2^{-k})$ tel que $||y - T(x_1 + \\dots + x_{k+1})|| < r 2^{-k-1}$.",
+      "Définissons $x = \\sum_{k=1}^\\infty x_k$. Puisque $X$ est un espace de Banach et que $\\sum ||x_k|| < \\sum 2^{1-k} < \\infty$, la série converge absolument et donc converge dans $X$. De plus, $||x|| < \\sum_{k=1}^\\infty 2^{1-k} = 2$. Par continuité de $T$, nous avons $T(x) = \\sum_{k=1}^\\infty T(x_k) = y$. Ainsi, $B_Y(0, r/2) \\subset T(B_X(0, 2))$, ce qui prouve que l'image de tout voisinage de l'origine contient un voisinage de l'origine dans $Y$. Pour un ouvert arbitraire $U \\subset X$ et $x \\in U$, soit $B_X(x, \\epsilon) \\subset U$. Alors $T(U)$ contient $T(x) + T(B_X(0, \\epsilon))$, qui est un voisinage ouvert de $T(x)$. Par conséquent, $T(U)$ est ouvert. $\\square$",
+      "H:Example",
+      "Considérons l'opérateur identité $I: \\ell^2(\\mathbb{N}) \\to \\ell^2(\\mathbb{N})$. Il est linéaire, borné et surjectif. Par le théorème de l'application ouverte, $I$ est une application ouverte. Explicitement, si $U = \\{x \\in \\ell^2(\\mathbb{N}) : ||x||_2 < 1\\}$, alors $I(U) = U$, qui est ouvert dans $\\ell^2(\\mathbb{N})$. Ceci se vérifie trivialement puisque l'image d'une boule ouverte par l'identité est exactement cette même boule ouverte.",
+      "H:Exercises",
+      "1. Soient $X$ et $Y$ des espaces de Banach et soit $T: X \\to Y$ une bijection linéaire bornée. Démontrer que l'opérateur inverse $T^{-1}: Y \\to X$ est également borné.",
+      "2. Donner un contre-exemple montrant que l'hypothèse de complétude sur l'espace de départ $X$ ou l'espace d'arrivée $Y$ ne peut être supprimée si l'on souhaite que la conclusion du théorème de l'application ouverte demeure vraie."
+   ]}},
+
   {id:"the-sound-of-radiators-in-winter",cat:"life",date:"2026-11-28",
    en:{title:"The Sound of Radiators in Winter",body:[
       "There is a particular rhythm to a room when the heating finally clicks on for the season. It starts with a faint metallic ping, like a distant pebble hitting a pipe, followed by a steady, low-frequency hum that settles into the background of the evening.",
