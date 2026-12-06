@@ -1,9 +1,9 @@
 # My Life in Trieste & Maths
 
-Here is personal website and bilingual (English/French) blog, I  am mathematics student at ICTP, Trieste.
+Here is my personal website and bilingual (English/French) blog, I  am mathematics student at ICTP, Trieste.
 
 - **My Life in Trieste:** stories from an international student in Italy.
-- **Maths:** university-level notes with statements and proofs (analysis, algebra, differential geometry).
+- **Maths:** university-level notes with statements and proofs (analysis, algebra, differential geometry...).
 - Also included: Journey, Research (publications) and Contact pages.
 
 Live site: `https://charlesabboang.github.io/personal_blog/` .
@@ -21,10 +21,10 @@ There is no build step and no framework. The site is plain HTML, CSS and JavaScr
 
 ## Content and rights
 
-All texts, stories and photos are by Charles Abboang. © 2026, all rights reserved. Please ask before reusing them.
+All texts, stories and photos are by Charles Abboang. © 2026, all rights reserved. Please ask me before reusing them.
 
 ---
 
 ## En bref (français)
 
-Site personnel et blog bilingue. Pour publier : modifie uniquement `posts.js`, ajoute un bloc d’article, puis clique sur **Commit changes**. Le site se met à jour en environ une minute. Les formules de maths s’écrivent en LaTeX entre `$...$`, avec chaque barre oblique inverse doublée.
+Site personnel et blog bilingue. 
