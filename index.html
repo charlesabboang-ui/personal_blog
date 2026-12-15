@@ -146,7 +146,7 @@ const short = s => s.replace(/^[^,:]*,\s*/,"");
 const refNum = k => REFS.findIndex(r=>r.key===k)+1;
 const cite = s => s.replace(/\[@([a-z0-9]+)(?:,\s*([^\]]+))?\]/g,(m,k,x)=>refNum(k)?`<a href="#ref-${k}">[${refNum(k)}${x?", "+x:""}]</a>`:m);
 const keysIn = c => { const out=[], re=/\[@([a-z0-9]+)/g, s=c.body.join(" "); let m; while((m=re.exec(s))) out.push(m[1]); return out; };
-const refList = keys => `<ul class="refs">${keys.map(k=>REFS.find(r=>r.key===k)).filter(Boolean).map(r=>`<li id="ref-${r.key}"><span class="meta">[${refNum(r.key)}]</span> ${esc(r.text)}${r.url?` <a href="${r.url}" target="_blank" rel="noopener">link</a>`:""}</li>`).join("")}</ul>`;
+const refList = keys => `<ul class="refs">${keys.map(k=>REFS.find(r=>r.key===k)).filter(Boolean).map(r=>`<li id="ref-${r.key}"><span class="meta">[${refNum(r.key)}]</span> ${esc(r.text)}${r.isbn?` ISBN ${esc(r.isbn)}.`:""}${r.doi?` <a href="https://doi.org/${r.doi}" target="_blank" rel="noopener">doi:${esc(r.doi)}</a>`:""}${r.url?` <a href="${r.url}" target="_blank" rel="noopener">link</a>`:""}</li>`).join("")}</ul>`;
 const sorted = list => list.slice().sort((a,b)=>(b.pin?1:0)-(a.pin?1:0) || (b.date||"").localeCompare(a.date||""));
 const item = p => `<a class="post-item" href="#post-${p.id}"><span class="meta"><span class="tag">${t_(p.cat)}</span>${p.date?" · "+fmt(p.date):""}</span><h2>${esc(L(p).title)}</h2></a>`;
 function render(){

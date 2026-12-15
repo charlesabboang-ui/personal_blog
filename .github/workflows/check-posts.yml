@@ -1,0 +1,32 @@
+name: Check posts
+
+# Runs on every change to the posts or the site, by hand or by the blog robot.
+# A red cross on a commit or pull request means something would display badly:
+# open the run to see which post and which line.
+on:
+  push:
+    branches: [main]
+    paths: [posts.js, index.html, tools/check-posts.cjs, .github/workflows/check-posts.yml]
+  pull_request:
+    paths: [posts.js, index.html, tools/check-posts.cjs, .github/workflows/check-posts.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install KaTeX (same version as index.html)
+        run: npm install --no-save --no-package-lock katex@0.16.9
+
+      - name: Check posts.js
+        run: node tools/check-posts.cjs posts.js
