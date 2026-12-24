@@ -82,7 +82,7 @@ const JOURNEY = [
  {d:"2020",fr:["Baccalauréat scientifique (Bac C)","Lycée de Bascheo, Cameroun"],en:["Baccalauréat SM (Bac C)","Lycée de Bascheo, Cameroon"]}
 ];
 const UI = {
- fr:{nav:{home:"Accueil",life:"Ma vie à Trieste",maths:"Maths",poems:"Poèmes",about:"À propos",journey:"Parcours",research:"Recherche",blog:"Blog",contact:"Contact"},
+ fr:{nav:{home:"Accueil",life:"Ma vie à Trieste",maths:"Maths",about:"À propos",journey:"Parcours",research:"Recherche",blog:"Blog",contact:"Contact"},
   role:"Mathématicien · Ma vie à Trieste et maths universitaires",
   intro:"Étudiant en mathématiques à l’ICTP (Trieste). Ici, je raconte ma vie en Italie et je publie des notes de maths de niveau universitaire, avec preuves.",
   readBlog:"Lire les articles",contactMe:"Me contacter",latest:"Derniers articles",all:"Tous les articles",back:"← Retour",
@@ -96,7 +96,7 @@ const UI = {
   summaries:[["Champs torse-forming et hypersurfaces nulles normalisées (2026)","Étude des hypersurfaces nulles normalisées dans des variétés semi-riemanniennes admettant un champ torse-forming : structure de produit triple, résultats d’obstruction, et conditions de totale géodésicité de l’écran ou de structure de soliton de Ricci."],["Opérateurs différentiels géométriques et changements de métrique (2026)","Cadre géométrique qui encode les singularités de la métrique dans les coefficients d’opérateurs différentiels sur un fond lisse ; comportement du laplacien et équations de la chaleur pour des métriques rugueuses."]],
   blogTitle:"Blog",contactTitle:"Contact",contactText:"Pour une collaboration, une question de maths ou un échange, écris-moi :",
   links:"Liens",foot:"© 2026 Charles Abboang. Tous droits réservés."},
- en:{nav:{home:"Home",life:"My Life in Trieste",maths:"Maths",poems:"Poems",about:"About",journey:"Journey",research:"Research",blog:"Blog",contact:"Contact"},
+ en:{nav:{home:"Home",life:"My Life in Trieste",maths:"Maths",about:"About",journey:"Journey",research:"Research",blog:"Blog",contact:"Contact"},
   role:"Mathematician · My Life in Trieste & University Maths",
   intro:"Mathematics student at ICTP (Trieste). Here I write about my life in Italy and publish university-level maths notes, with proofs.",
   readBlog:"Read the posts",contactMe:"Contact me",latest:"Latest posts",all:"All posts",back:"← Back",
@@ -129,7 +129,7 @@ const item = p => `<a class="post-item" href="#post-${p.id}"><span class="meta">
 function render(){
   const t = UI[lang], h = decodeURIComponent(location.hash.slice(1)) || "home";
   document.documentElement.lang = lang;
-  const keys = ["home","life","maths","poems","journey","about","contact"];
+  const keys = ["home","life","maths","journey","about","contact"];
   $("nav").innerHTML = keys.map(k=>`<a href="#${k==="home"?"":k}" ${(h===k||(h.startsWith("post-")&&(POSTS.find(p=>"post-"+p.id===h)||{}).cat===k))?'class="on"':''}>${t.nav[k]}</a>`).join("") + `<button class="lang" id="lang">${lang==="fr"?"EN":"FR"}</button>`;
   $("lang").onclick = () => { lang = lang==="fr"?"en":"fr"; try{localStorage.setItem("lang",lang);}catch(e){} render(); };
   $("foot").textContent = t.foot;
