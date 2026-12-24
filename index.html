@@ -134,10 +134,10 @@ let lang = "fr";
 try{ lang = localStorage.getItem("lang") || ((navigator.language||"fr").startsWith("en") ? "en" : "fr"); }catch(e){}
 const $ = id => document.getElementById(id);
 const esc = s => s.replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
-const fmt = d => new Date(d).toLocaleDateString(lang==="fr"?"fr-FR":"en-GB",{day:"numeric",month:"long",year:"numeric"});
+const fmt = d => d ? new Date(d+"T12:00:00").toLocaleDateString(lang==="fr"?"fr-FR":"en-GB",{day:"numeric",month:"long",year:"numeric"}) : "";
 const t_ = c => UI[lang].nav[c];
 const L = p => p[lang] || p.en || p.fr;
-const item = p => `<a class="post-item" href="#post-${p.id}"><span class="meta"><span class="tag">${t_(p.cat)}</span> · ${fmt(p.date)}</span><h2>${esc(L(p).title)}</h2></a>`;
+const item = p => `<a class="post-item" href="#post-${p.id}"><span class="meta"><span class="tag">${t_(p.cat)}</span>${fmt(p.date)?` · ${fmt(p.date)}`:""}</span><h2>${esc(L(p).title)}</h2></a>`;
 function render(){
   const t = UI[lang], h = decodeURIComponent(location.hash.slice(1)) || "home";
   document.documentElement.lang = lang;
@@ -160,7 +160,7 @@ function render(){
     v.innerHTML = `<h1>${t.nav[h]}</h1>${POSTS.filter(p=>h==="blog"||p.cat===h).slice().sort((a,b)=>b.date.localeCompare(a.date)).map(item).join("")}`;
   } else if(h.startsWith("post-") && POSTS.some(p=>"post-"+p.id===h)){
     const p = POSTS.find(p=>"post-"+p.id===h), c = L(p); title = c.title + " — Charles Abboang";
-    v.innerHTML = `<p class="meta" style="margin-top:32px"><span class="tag">${t_(p.cat)}</span> · ${fmt(p.date)}</p><h1 style="margin-top:8px">${esc(c.title)}</h1><article>${c.body.map(x=>x.startsWith("EQ:")?`<div class="eq">${esc(x.slice(3))}</div>`:x.startsWith("H:")?`<h2>${esc(x.slice(2))}</h2>`:`<p>${esc(x)}</p>`).join("")}</article><a class="back" href="#${p.cat}">${t.back}</a>`;
+    v.innerHTML = `<p class="meta" style="margin-top:32px"><span class="tag">${t_(p.cat)}</span>${fmt(p.date)?` · ${fmt(p.date)}`:""}</p><h1 style="margin-top:8px">${esc(c.title)}</h1><article>${c.body.map(x=>x.startsWith("EQ:")?`<div class="eq">${esc(x.slice(3))}</div>`:x.startsWith("H:")?`<h2>${esc(x.slice(2))}</h2>`:`<p>${esc(x)}</p>`).join("")}</article><a class="back" href="#${p.cat}">${t.back}</a>`;
     window.scrollTo(0,0);
   } else if(h==="contact"){
     v.innerHTML = `<h1>${t.contactTitle}</h1><article><p>${t.contactText}</p><p><a class="btn" href="mailto:${EMAIL}">${EMAIL}</a></p><h2>${t.links}</h2><ul class="clean"><li><a href="${SITE}" target="_blank" rel="noopener">Google Sites</a></li><li><a href="${PUBS[1][1]}" target="_blank" rel="noopener">ResearchGate</a></li></ul></article>${back}`;
