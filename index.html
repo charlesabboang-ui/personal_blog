@@ -157,7 +157,7 @@ function render(){
     title = (lang==="fr" ? "Poèmes" : "Poems") + " — Charles Abboang";
     v.innerHTML = `<h1>Poèmes d’un Univers Lightlike</h1><article><p>${lang==="fr"?"Recueil poétique au format PDF.":"Poetry collection in PDF format."}</p><p><a class="btn" href="pdfs/null-horizon.pdf" download>PDF · Télécharger</a></p><iframe class="pdf-frame" src="pdfs/null-horizon.pdf" title="Poèmes d’un Univers Lightlike"></iframe></article>${back}`;
   } else if(["blog","life","maths"].includes(h)){
-    v.innerHTML = `<h1>${t.nav[h]}</h1>${POSTS.filter(p=>h==="blog"||p.cat===h).slice().sort((a,b)=>b.date.localeCompare(a.date)).map(item).join("")}`;
+    v.innerHTML = `<h1>${t.nav[h]}</h1>${POSTS.filter(p=>h==="blog"||p.cat===h).slice().sort((a,b)=>(b.date||"").localeCompare(a.date||"")).map(item).join("")}`;
   } else if(h.startsWith("post-") && POSTS.some(p=>"post-"+p.id===h)){
     const p = POSTS.find(p=>"post-"+p.id===h), c = L(p); title = c.title + " — Charles Abboang";
     v.innerHTML = `<p class="meta" style="margin-top:32px"><span class="tag">${t_(p.cat)}</span>${fmt(p.date)?` · ${fmt(p.date)}`:""}</p><h1 style="margin-top:8px">${esc(c.title)}</h1><article>${c.body.map(x=>x.startsWith("EQ:")?`<div class="eq">${esc(x.slice(3))}</div>`:x.startsWith("H:")?`<h2>${esc(x.slice(2))}</h2>`:`<p>${esc(x)}</p>`).join("")}</article><a class="back" href="#${p.cat}">${t.back}</a>`;
@@ -165,7 +165,7 @@ function render(){
   } else if(h==="contact"){
     v.innerHTML = `<h1>${t.contactTitle}</h1><article><p>${t.contactText}</p><p><a class="btn" href="mailto:${EMAIL}">${EMAIL}</a></p><h2>${t.links}</h2><ul class="clean"><li><a href="${SITE}" target="_blank" rel="noopener">Google Sites</a></li><li><a href="${PUBS[1][1]}" target="_blank" rel="noopener">ResearchGate</a></li></ul></article>${back}`;
   } else {
-    v.innerHTML = `<section class="hero2"><img src="${PHOTO}" alt="Charles Abboang" width="120" height="120"><h1>Charles De Gaule<br>Abboang Aveved</h1><p class="meta">${t.role}</p><p class="lead">${esc(t.intro)}</p><a class="btn" href="#life">${t.readBlog}</a><a class="btn alt" href="#contact">${t.contactMe}</a></section><div class="grid">${t.cards.map(c=>`<a class="card" href="#${c[2]}"><h3>${c[0]}</h3><p>${c[1]}</p></a>`).join("")}</div><h2 style="margin-top:36px">${t.latest}</h2>${POSTS.slice().sort((a,b)=>b.date.localeCompare(a.date)).slice(0,3).map(item).join("")}<a class="back" href="#blog">${t.all} →</a>`;
+    v.innerHTML = `<section class="hero2"><img src="${PHOTO}" alt="Charles Abboang" width="120" height="120"><h1>Charles De Gaule<br>Abboang Aveved</h1><p class="meta">${t.role}</p><p class="lead">${esc(t.intro)}</p><a class="btn" href="#life">${t.readBlog}</a><a class="btn alt" href="#contact">${t.contactMe}</a></section><div class="grid">${t.cards.map(c=>`<a class="card" href="#${c[2]}"><h3>${c[0]}</h3><p>${c[1]}</p></a>`).join("")}</div><h2 style="margin-top:36px">${t.latest}</h2>${POSTS.slice().sort((a,b)=>(b.date||"").localeCompare(a.date||"")).slice(0,3).map(item).join("")}<a class="back" href="#blog">${t.all} →</a>`;
   }
   document.title = title;
   math();
