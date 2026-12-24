@@ -18,6 +18,16 @@ const REFS = [
  {key:"kemajou",text:"T. Kemajou Mbiakop and C. Abboang Aveved, Torse-forming vector fields and normalized null hypersurfaces, International Journal of Maps in Mathematics 9(1) (2026), 160–180.",url:"https://simadp.com/journalmim/article/view/429"}
 ];
 const POSTS = [
+  {id:"niveau-moins-un",cat:"life",date:"2026-12-24",
+   en:{title:"Level Minus One",body:[
+      "For several days now, pasta has repulsed me. When I think of Maan’s food as Christmas approaches in Bascheo, it physically hurts. Yet my five years in Maroua taught me at least how to boil rice, except that meat is expensive here, leaving me without protein.",
+      "I am down on level minus one, where the kitchen is located, alongside my friend Medard. Together, we will surely manage to make ourselves something before Monday."
+   ]},
+   fr:{title:"Le niveau moins un",body:[
+      "Ça fait déjà quelques jours que la pâte me dégoûte et quand je pense à la nourriture de Maan à l’approche de Noël actuellement à Bascheo, j’ai mal. Mais bon, mes cinq années a Maroua m’ont appris à bouillir au moins le riz, sauf que la viande est chère ici, donc pas de protéine pour moi.",
+      "Je suis au niveau moins un où il y a la cuisine avec mon ami Médard, nous allons nous fabriquer quelque chose sûrement avant lundi."
+   ]}},
+
   {id:"compactness-of-the-cantor-set",cat:"maths",date:"2026-12-19",
    en:{title:"Compactness of the Cantor Set",body:[
       "When studying real analysis, one often encounters sets that are far more intricate than simple intervals or finite unions of intervals. The Cantor ternary set provides a foundational example of a set that is uncountable, totally disconnected, and has Lebesgue measure zero, yet shares crucial topological properties with the entire real line. In this post, we give a complete, rigorous proof that the Cantor set is compact.",
