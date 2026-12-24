@@ -5,18 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Charles Abboang — My Life in Trieste &amp; Maths</title>
 <meta name="description" content="Site personnel de Charles De Gaule Abboang Aveved, mathématicien. Personal website of a mathematician.">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Charles Abboang">
-<meta property="og:title" content="Charles Abboang — My Life in Trieste &amp; Maths">
-<meta property="og:description" content="University-level maths notes with proofs, and stories from an international student in Trieste.">
-<meta property="og:url" content="https://charlesabboang-ui.github.io/Personal_BLOG/">
-<meta property="og:image" content="https://charlesabboang-ui.github.io/Personal_BLOG/preview.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>∇</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#fbfaf7;--ink:#1d2421;--muted:#5d6a64;--accent:#1f6f5c;--line:#dcdfd8;--card:#fff;color-scheme:light;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -24,53 +15,50 @@ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:en
 :root[data-theme="dark"]{--bg:#141a18;--ink:#e9eeeb;--muted:#9aa8a1;--accent:#5fcfb2;--line:#2a3532;--card:#1a2220;color-scheme:dark}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.7 "Source Serif 4",Georgia,"Times New Roman",serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.7 Literata,Georgia,serif}
 .wrap{max-width:680px;margin:0 auto;padding:0 20px 64px}
 header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
-.brand{font:700 18px "Inter",system-ui,sans-serif;color:var(--ink);text-decoration:none}
+.brand{font:700 18px "Space Grotesk",system-ui,sans-serif;color:var(--ink);text-decoration:none}
 .brand span{color:var(--accent)}
-nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:14px;align-items:center;font:500 15px "Inter",system-ui,sans-serif}
+nav{display:flex;gap:14px;align-items:center;font:500 15px "Space Grotesk",system-ui,sans-serif}
 nav a,nav button{color:var(--muted);text-decoration:none;background:none;border:0;font:inherit;cursor:pointer;padding:6px 2px}
 nav a:hover,nav button:hover,nav .on{color:var(--accent)}
 nav .lang{border:1px solid var(--line);border-radius:4px;padding:4px 10px;color:var(--ink)}
-h1,h2,h3{font-family:"Inter",system-ui,sans-serif;line-height:1.15}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.15}
 h1{font-size:clamp(30px,7vw,44px);margin:36px 0 12px;letter-spacing:-.02em}
 h2{font-size:22px;margin:0 0 4px}
 .lead{color:var(--muted);font-size:19px}
+.hero{display:flex;gap:18px;align-items:center;margin-top:30px}
+.hero img{width:88px;height:88px;border-radius:50%;object-fit:cover;border:2px solid var(--accent);flex:none}
 .post-item{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
 .post-item:hover h2{color:var(--accent)}
-.meta{font:500 13px "Inter",system-ui,sans-serif;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.meta{font:500 13px "Space Grotesk",system-ui,sans-serif;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
 .tag{color:var(--accent)}
 article p,article li{max-width:62ch}
-article p{white-space:pre-line}
 article h2{margin:28px 0 8px}
-.eq{background:var(--card);border-left:3px solid var(--accent);padding:12px 16px;font-size:20px;overflow-x:auto;margin:18px 0}
+.eq{background:var(--card);border-left:3px solid var(--accent);padding:12px 16px;font-family:"Cambria Math","STIX Two Math",Georgia,serif;font-size:20px;overflow-x:auto;margin:18px 0}
 a{color:var(--accent)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.back{display:inline-block;margin-top:22px;font:500 15px "Inter",system-ui,sans-serif}
-.tl{list-style:none;margin:24px 0 0;padding:0 0 0 18px;border-left:2px solid var(--accent)}
-.tl li{position:relative;margin-bottom:24px}
-.tl li::before{content:"";position:absolute;left:-25px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--accent)}
-.tl .meta{display:block}
-.hero2{padding:40px 0 8px}
-.hero2 img{width:120px;height:120px;border-radius:50%;object-fit:cover;border:3px solid var(--accent)}
+.back{display:inline-block;margin-top:22px;font:500 15px "Space Grotesk",system-ui,sans-serif}
+.tl{list-style:none;margin:24px 0 0;padding:0 0 0 18px;border-left:2px solid var(--accent)}.tl li{position:relative;margin-bottom:24px}.tl li::before{content:"";position:absolute;left:-25px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--accent)}.tl .meta{display:block}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+
+nav{flex-wrap:wrap;justify-content:flex-end}
+.hero2{padding:40px 0 8px}.hero2 img{width:120px;height:120px;border-radius:50%;object-fit:cover;border:3px solid var(--accent)}
 .hero2 h1{margin:18px 0 8px}
-.btn{display:inline-block;background:var(--accent);color:var(--bg);text-decoration:none;font:500 16px "Inter",system-ui,sans-serif;padding:12px 20px;border-radius:4px;margin:6px 8px 6px 0}
+.btn{display:inline-block;background:var(--accent);color:var(--bg);text-decoration:none;font:500 16px "Space Grotesk",system-ui,sans-serif;padding:12px 20px;border-radius:4px;margin:6px 8px 6px 0}
 .btn.alt{background:transparent;color:var(--accent);border:2px solid var(--accent);padding:10px 18px}
 .grid{display:grid;gap:14px;margin:18px 0}
 .card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px 18px;color:inherit;text-decoration:none;display:block}
-.card h3{margin:0 0 6px;font-size:18px}
-.card p{margin:0;color:var(--muted);font-size:16px}
+.card h3{margin:0 0 6px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:16px}
 .card:hover{border-color:var(--accent)}
 ul.clean{padding-left:20px}
-footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.pdf-frame{width:100%;height:720px;border:1px solid var(--line);border-radius:6px;background:var(--card)}
 @media (min-width:640px){.grid{grid-template-columns:repeat(3,1fr)}}
-.sec{margin:32px 0 10px}.grid1{display:grid;gap:14px;margin:12px 0}.refs{list-style:none;padding:0;margin:8px 0}.refs li{margin-bottom:10px;font-size:16px}.coursenav{display:flex;justify-content:space-between;margin:28px 0 0;font:500 15px "Inter",system-ui,sans-serif}
 </style>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script>window.onerror=function(m,s,l){var v=document.getElementById("view");if(v&&!v.innerHTML){v.innerHTML='<p style="padding:20px;font:16px sans-serif">Loading error: '+m+' ('+String(s||"").split("/").pop()+':'+l+'). Please open this page in Chrome or Safari.</p>';}};</script>
 </head>
 <body>
 <div class="wrap">
@@ -78,14 +66,14 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-si
 <a class="brand" href="#" id="brand">Charles <span>Abboang</span></a>
 <nav id="nav"></nav>
 </header>
-<main id="view"><noscript><p style="padding:20px">This site needs JavaScript. Please enable it or open the page in Chrome or Safari.</p></noscript></main>
+<main id="view"></main>
 <footer id="foot"></footer>
 </div>
 <script src="posts.js"></script>
 <script>
 const PHOTO = "data:image/jpeg;base64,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";
 const JOURNEY = [
- {d:"Sep. 2026 → Today",fr:["Diplôme postuniversitaire en mathématiques","ICTP, Trieste, Italie"],en:["Postgraduate Diploma in Mathematics","ICTP, Trieste, Italy"]},
+ {d:"Sep. 2026 →",fr:["Diplôme postuniversitaire en mathématiques","ICTP, Trieste, Italie"],en:["Postgraduate Diploma in Mathematics","ICTP, Trieste, Italy"]},
  {d:"Fév. 2026",fr:["1er prix, AIMS Innovation Week","MathClair : un tuteur de maths vocal piloté par l’IA"],en:["1st Prize, AIMS Innovation Week","MathClair: a voice-interactive AI maths tutor"]},
  {d:"2026",fr:["Article publié : Torse-forming vector fields and normalized null hypersurfaces","International Journal of Maps in Mathematics, 9(1), 160–180"],en:["Published article: Torse-forming vector fields and normalized null hypersurfaces","International Journal of Maps in Mathematics, 9(1), 160–180"]},
  {d:"2025 – 2026",fr:["Master en sciences fondamentales (mathématiques)","AIMS Cameroun, Limbé · Essai : Opérateurs différentiels géométriques et changements de métrique"],en:["MSc in Fundamental Sciences (Mathematics)","AIMS Cameroon, Limbe · Essay: Geometric Differential Operators and Changes of Metric"]},
@@ -94,33 +82,33 @@ const JOURNEY = [
  {d:"2020",fr:["Baccalauréat scientifique (Bac C)","Lycée de Bascheo, Cameroun"],en:["Baccalauréat SM (Bac C)","Lycée de Bascheo, Cameroon"]}
 ];
 const UI = {
- fr:{nav:{home:"Accueil",about:"À propos",life:"Ma vie à Trieste",maths:"Maths",journey:"Parcours",research:"Recherche",blog:"Blog",contact:"Contact"},
+ fr:{nav:{home:"Accueil",life:"Ma vie à Trieste",maths:"Maths",poems:"Poèmes",about:"À propos",journey:"Parcours",research:"Recherche",blog:"Blog",contact:"Contact"},
   role:"Mathématicien · Ma vie à Trieste et maths universitaires",
   intro:"Étudiant en mathématiques à l’ICTP (Trieste). Ici, je raconte ma vie en Italie et je publie des notes de maths de niveau universitaire, avec preuves.",
-  contactMe:"Me contacter",courses:"Cours",notes:"Notes",lessons:"leçons",lesson:"Leçon",next:"Suivant",prev:"Précédent",refs:"Références",start:"Commencer le cours",readBlog:"Lire les articles",latest:"Derniers articles",all:"Tous les articles",back:"← Retour",
-  cards:[["Ma vie à Trieste","Récits d’un étudiant international à l’ICTP.","life"],["Maths","Notes de niveau universitaire, avec preuves.","maths"],["Recherche","Géométrie différentielle et publications.","research"]],
+  readBlog:"Lire les articles",contactMe:"Me contacter",latest:"Derniers articles",all:"Tous les articles",back:"← Retour",
+  cards:[["Ma vie à Trieste","Récits d’un étudiant international à l’ICTP.","life"],["Maths","Notes de niveau universitaire, avec preuves.","maths"],["Recherche","Géométrie différentielle et publications.","research"],["Poèmes","Poèmes d’un Univers Lightlike.","poems"]],
   aboutTitle:"À propos",
-  aboutBody:["Je suis Charles De Gaule Abboang Aveved, camerounais. J’ai étudié à l’Université de Maroua puis à AIMS Cameroun, et je suis le diplôme postuniversitaire de mathématiques à l’ICTP, à Trieste.","Mes thèmes : géométrie différentielle, analyse géométrique, variétés lorentziennes et semi-riemanniennes, courbure, mathématiques appliquées et calcul scientifique.","J’ai créé MathClair, un tuteur de mathématiques vocal piloté par l’IA, pour aider les élèves du secondaire à apprendre à la maison. Il a reçu le 1er prix de l’AIMS Innovation Week 2026.","Langues : français (natif), anglais (professionnel)."],
+  aboutBody:["Je suis Charles De Gaule Abboang Aveved, mathématicien camerounais. J’ai étudié à l’Université de Maroua puis à AIMS Cameroun, et je suis le diplôme postuniversitaire de mathématiques à l’ICTP, à Trieste.","Mes thèmes : géométrie différentielle, analyse géométrique, variétés lorentziennes et semi-riemanniennes, courbure, mathématiques appliquées et calcul scientifique.","J’ai créé MathClair, un tuteur de mathématiques vocal piloté par l’IA, pour aider les élèves du secondaire à apprendre à la maison. Il a reçu le 1er prix de l’AIMS Innovation Week 2026.","Langues : français (natif), anglais (professionnel)."],
   journeyTitle:"Mon parcours",
   researchTitle:"Recherche",interests:"Centres d’intérêt",
   interestList:["Géométrie différentielle et analyse géométrique","Variétés lorentziennes et semi-riemanniennes","Sous-variétés lightlike (nulles)","Champs torse-forming, solitons de Ricci, courbure","Opérateurs différentiels géométriques"],
   pubs:"Publications",
   summaries:[["Champs torse-forming et hypersurfaces nulles normalisées (2026)","Étude des hypersurfaces nulles normalisées dans des variétés semi-riemanniennes admettant un champ torse-forming : structure de produit triple, résultats d’obstruction, et conditions de totale géodésicité de l’écran ou de structure de soliton de Ricci."],["Opérateurs différentiels géométriques et changements de métrique (2026)","Cadre géométrique qui encode les singularités de la métrique dans les coefficients d’opérateurs différentiels sur un fond lisse ; comportement du laplacien et équations de la chaleur pour des métriques rugueuses."]],
-  contactTitle:"Contact",contactText:"Pour une collaboration, une question de maths ou un échange, écris-moi :",
+  blogTitle:"Blog",contactTitle:"Contact",contactText:"Pour une collaboration, une question de maths ou un échange, écris-moi :",
   links:"Liens",foot:"© 2026 Charles Abboang. Tous droits réservés."},
- en:{nav:{home:"Home",about:"About",life:"My Life in Trieste",maths:"Maths",journey:"Journey",research:"Research",blog:"Blog",contact:"Contact"},
+ en:{nav:{home:"Home",life:"My Life in Trieste",maths:"Maths",poems:"Poems",about:"About",journey:"Journey",research:"Research",blog:"Blog",contact:"Contact"},
   role:"Mathematician · My Life in Trieste & University Maths",
   intro:"Mathematics student at ICTP (Trieste). Here I write about my life in Italy and publish university-level maths notes, with proofs.",
-  contactMe:"Contact me",courses:"Courses",notes:"Notes",lessons:"lessons",lesson:"Lesson",next:"Next",prev:"Previous",refs:"References",start:"Start the course",readBlog:"Read the posts",latest:"Latest posts",all:"All posts",back:"← Back",
-  cards:[["My Life in Trieste","Stories from an international student at ICTP.","life"],["Maths","University-level notes, with proofs.","maths"],["Research","Differential geometry and publications.","research"]],
+  readBlog:"Read the posts",contactMe:"Contact me",latest:"Latest posts",all:"All posts",back:"← Back",
+  cards:[["My Life in Trieste","Stories from an international student at ICTP.","life"],["Maths","University-level notes, with proofs.","maths"],["Research","Differential geometry and publications.","research"],["Poems","Poems from a Lightlike Universe.","poems"]],
   aboutTitle:"About",
-  aboutBody:["I am Charles De Gaule Abboang Aveved, a Cameroonian. I studied at the University of Maroua and at AIMS Cameroon, and I am following the Postgraduate Diploma in Mathematics at ICTP in Trieste.","My topics: differential geometry, geometric analysis, Lorentzian and semi-Riemannian manifolds, curvature, applied mathematics and scientific computing.","I built MathClair, a voice-interactive AI mathematics tutor that helps secondary-school students learn at home. It won 1st Prize at AIMS Innovation Week 2026.","Languages: French (native), English (professional)."],
+  aboutBody:["I am Charles De Gaule Abboang Aveved, a Cameroonian mathematician. I studied at the University of Maroua and at AIMS Cameroon, and I am following the Postgraduate Diploma in Mathematics at ICTP in Trieste.","My topics: differential geometry, geometric analysis, Lorentzian and semi-Riemannian manifolds, curvature, applied mathematics and scientific computing.","I built MathClair, a voice-interactive AI mathematics tutor that helps secondary-school students learn at home. It won 1st Prize at AIMS Innovation Week 2026.","Languages: French (native), English (professional)."],
   journeyTitle:"My journey",
   researchTitle:"Research",interests:"Interests",
   interestList:["Differential geometry and geometric analysis","Lorentzian and semi-Riemannian manifolds","Lightlike (null) submanifolds","Torse-forming vector fields, Ricci solitons, curvature","Geometric differential operators"],
   pubs:"Publications",
   summaries:[["Torse-forming vector fields and normalized null hypersurfaces (2026)","A study of normalized null hypersurfaces in semi-Riemannian manifolds admitting a torse-forming field: triple product structure, obstruction results, and conditions for totally screen geodesic or Ricci soliton structures."],["Geometric differential operators and changes of metric (2026)","A geometric framework encoding metric singularities as coefficients of differential operators on smooth backgrounds; behaviour of Laplacians and heat equations for rough metrics."]],
-  contactTitle:"Contact",contactText:"For a collaboration, a maths question or just to chat, write to me:",
+  blogTitle:"Blog",contactTitle:"Contact",contactText:"For a collaboration, a maths question or just to chat, write to me:",
   links:"Links",foot:"© 2026 Charles Abboang. All rights reserved."}
 };
 const PUBS = [
@@ -128,73 +116,44 @@ const PUBS = [
  ["Abboang Aveved, C. D. G. (2026). Geometric Differential Operators and Changes of Metric. Master’s Essay, AIMS Cameroon.","https://www.researchgate.net/publication/414502810"],
  ["Abboang Aveved, C. D. G. (2025). Torse-Forming Vector Fields on Lightlike Hypersurfaces. Master’s Thesis, University of Maroua.","https://www.researchgate.net/publication/414471578"]
 ];
-const EMAIL1 = atob("Y2hhcmxlcy5hYmJvYW5nQGFpbXMtY2FtZXJvb24ub3Jn");
-const EMAIL2 = atob("Y2FiYm9hbmdAaWN0cC5pdA==");
+const EMAIL = "charlesabboang@aims-cameroon.org";
 const SITE = "https://sites.google.com/aims-cameroon.org/charlesabboang";
-const COLORS = {red:"#d6336c",blue:"#1c7ed6",green:"#2f9e44",orange:"#e8590c",purple:"#7048e8"};
 let lang = "fr";
 try{ lang = localStorage.getItem("lang") || ((navigator.language||"fr").startsWith("en") ? "en" : "fr"); }catch(e){}
 const $ = id => document.getElementById(id);
-const esc = s => String(s).replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
-const bold = s => s.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>");
-const tint = s => s.replace(/\{(red|blue|green|orange|purple)\|(.+?)\}/g,(m,c,t)=>`<span style="color:${COLORS[c]}">${t}</span>`);
+const esc = s => s.replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
 const fmt = d => new Date(d).toLocaleDateString(lang==="fr"?"fr-FR":"en-GB",{day:"numeric",month:"long",year:"numeric"});
 const t_ = c => UI[lang].nav[c];
 const L = p => p[lang] || p.en || p.fr;
-const STAND = () => POSTS.filter(p=>!p.course);
-const short = s => s.replace(/^[^,:]*,\s*/,"");
-const refNum = k => REFS.findIndex(r=>r.key===k)+1;
-const cite = s => s.replace(/\[@([a-z0-9]+)(?:,\s*([^\]]+))?\]/g,(m,k,x)=>refNum(k)?`<a href="#ref-${k}">[${refNum(k)}${x?", "+x:""}]</a>`:m);
-const keysIn = c => { const out=[], re=/\[@([a-z0-9]+)/g, s=c.body.join(" "); let m; while((m=re.exec(s))) out.push(m[1]); return out; };
-const refList = keys => `<ul class="refs">${keys.map(k=>REFS.find(r=>r.key===k)).filter(Boolean).map(r=>`<li id="ref-${r.key}"><span class="meta">[${refNum(r.key)}]</span> ${esc(r.text)}${r.isbn?` ISBN ${esc(r.isbn)}.`:""}${r.doi?` <a href="https://doi.org/${r.doi}" target="_blank" rel="noopener">doi:${esc(r.doi)}</a>`:""}${r.url?` <a href="${r.url}" target="_blank" rel="noopener">link</a>`:""}</li>`).join("")}</ul>`;
-const sorted = list => list.slice().sort((a,b)=>(b.pin?1:0)-(a.pin?1:0) || (b.date||"").localeCompare(a.date||""));
-const item = p => `<a class="post-item" href="#post-${p.id}"><span class="meta"><span class="tag">${t_(p.cat)}</span>${p.date?" · "+fmt(p.date):""}</span><h2>${esc(L(p).title)}</h2></a>`;
+const item = p => `<a class="post-item" href="#post-${p.id}"><span class="meta"><span class="tag">${t_(p.cat)}</span> · ${fmt(p.date)}</span><h2>${esc(L(p).title)}</h2></a>`;
 function render(){
   const t = UI[lang], h = decodeURIComponent(location.hash.slice(1)) || "home";
   document.documentElement.lang = lang;
-  const keys = ["home","about","life","maths","journey"];
-  const cur = (POSTS.find(p=>"post-"+p.id===h)||{}).cat;
-  $("nav").innerHTML = keys.map(k=>`<a href="#${k==="home"?"":k}" ${(h===k||(h.startsWith("post-")&&cur===k)||(k==="maths"&&(h.startsWith("course-")||h.startsWith("ref"))))?'class="on"':''}>${t.nav[k]}</a>`).join("") + `<button class="lang" id="lang">${lang==="fr"?"EN":"FR"}</button>`;
+  const keys = ["home","life","maths","poems","journey","about","contact"];
+  $("nav").innerHTML = keys.map(k=>`<a href="#${k==="home"?"":k}" ${(h===k||(h.startsWith("post-")&&(POSTS.find(p=>"post-"+p.id===h)||{}).cat===k))?'class="on"':''}>${t.nav[k]}</a>`).join("") + `<button class="lang" id="lang">${lang==="fr"?"EN":"FR"}</button>`;
   $("lang").onclick = () => { lang = lang==="fr"?"en":"fr"; try{localStorage.setItem("lang",lang);}catch(e){} render(); };
-  $("foot").innerHTML = esc(t.foot) + ` · <a href="#references">${t.refs}</a>`;
+  $("foot").textContent = t.foot;
   const v = $("view"), back = `<a class="back" href="#">${t.back}</a>`;
   let title = "Charles Abboang";
   if(h==="about"){
     v.innerHTML = `<h1>${t.aboutTitle}</h1><article>${t.aboutBody.map(p=>`<p>${esc(p)}</p>`).join("")}</article>${back}`;
   } else if(h==="journey"){
-    v.innerHTML = `<h1>${t.journeyTitle}</h1><ol class="tl">${JOURNEY.map(j=>`<li><span class="meta">${esc(j.d)}</span><strong>${esc(j[lang][0])}</strong><br><span style="color:var(--muted)">${esc(j[lang][1])}</span></li>`).join("")}</ol>${back}`;
+    v.innerHTML = `<h1>${t.journeyTitle}</h1><ol class="tl">${JOURNEY.map(j=>`<li><span class="meta">${j.d}</span><strong>${esc(j[lang][0])}</strong><br><span style="color:var(--muted)">${esc(j[lang][1])}</span></li>`).join("")}</ol>${back}`;
   } else if(h==="research"){
     v.innerHTML = `<h1>${t.researchTitle}</h1><article><h2>${t.interests}</h2><ul class="clean">${t.interestList.map(i=>`<li>${esc(i)}</li>`).join("")}</ul>${t.summaries.map(s=>`<h2>${esc(s[0])}</h2><p>${esc(s[1])}</p>`).join("")}<h2>${t.pubs}</h2><ul class="clean">${PUBS.map(p=>`<li><a href="${p[1]}" target="_blank" rel="noopener">${esc(p[0])}</a></li>`).join("")}</ul></article>${back}`;
-  } else if(h==="maths"){
-    v.innerHTML = `<h1>${t.nav.maths}</h1><h2 class="sec">${t.courses}</h2><div class="grid1">${COURSES.map(c=>{const cc=c[lang]||c.en,n=POSTS.filter(p=>p.course===c.id).length;return `<a class="card" href="#course-${c.id}"><h3>${esc(cc.title)}</h3><p>${esc(cc.desc)}</p><p class="meta" style="margin-top:8px">${n} ${t.lessons}</p></a>`}).join("")}</div><h2 class="sec">${t.notes}</h2>${sorted(STAND().filter(p=>p.cat==="maths")).map(item).join("")}<p><a class="back" href="#references">${t.refs}</a></p>`;
-  } else if(h==="blog"||h==="life"){
-    v.innerHTML = `<h1>${t.nav[h]}</h1>${sorted(STAND().filter(p=>h==="blog"||p.cat===h)).map(item).join("")}`;
-  } else if(h.startsWith("course-")){
-    const c = COURSES.find(c=>"course-"+c.id===h);
-    if(!c){ v.innerHTML = `<h1>404</h1>${back}`; }
-    else {
-      const cc = c[lang]||c.en, ls = POSTS.filter(p=>p.course===c.id).sort((a,b)=>a.order-b.order);
-      title = cc.title + " — Charles Abboang";
-      v.innerHTML = `<p class="meta" style="margin-top:32px"><a href="#maths">${t.nav.maths}</a></p><h1 style="margin-top:8px">${esc(cc.title)}</h1><article><p>${esc(cc.desc)}</p></article><a class="btn" href="#post-${ls[0].id}">${t.start}</a><h2 class="sec">${t.lessons}</h2>${ls.map(p=>`<a class="post-item" href="#post-${p.id}"><span class="meta">${t.lesson} ${p.order}</span><h2>${esc(short(L(p).title))}</h2></a>`).join("")}<p><a class="back" href="#references">${t.refs}</a> · <a class="back" href="#maths">${t.back}</a></p>`;
-    }
-  } else if(h==="references"||h.startsWith("ref-")){
-    v.innerHTML = `<h1>${t.refs}</h1>${refList(REFS.map(r=>r.key))}${back}`;
-    const el = document.getElementById(h.startsWith("ref-")?h:"");
-    if(el && el.scrollIntoView){ el.scrollIntoView(); el.style.background = "var(--card)"; }
+  } else if(h==="poems"){
+    title = (lang==="fr" ? "Poèmes" : "Poems") + " — Charles Abboang";
+    v.innerHTML = `<h1>Poèmes d’un Univers Lightlike</h1><article><p>${lang==="fr"?"Recueil poétique au format PDF.":"Poetry collection in PDF format."}</p><p><a class="btn" href="pdfs/null-horizon.pdf" download>PDF · Télécharger</a></p><iframe class="pdf-frame" src="pdfs/null-horizon.pdf" title="Poèmes d’un Univers Lightlike"></iframe></article>${back}`;
+  } else if(["blog","life","maths"].includes(h)){
+    v.innerHTML = `<h1>${t.nav[h]}</h1>${POSTS.filter(p=>h==="blog"||p.cat===h).slice().sort((a,b)=>b.date.localeCompare(a.date)).map(item).join("")}`;
   } else if(h.startsWith("post-") && POSTS.some(p=>"post-"+p.id===h)){
     const p = POSTS.find(p=>"post-"+p.id===h), c = L(p); title = c.title + " — Charles Abboang";
-    const co = p.course ? COURSES.find(x=>x.id===p.course) : null;
-    const ls = co ? POSTS.filter(q=>q.course===co.id).sort((a,b)=>a.order-b.order) : [];
-    const i = ls.findIndex(q=>q.id===p.id);
-    const cn = co ? `<p class="coursenav">${i>0?`<a href="#post-${ls[i-1].id}">← ${t.prev}</a>`:"<span></span>"}${i<ls.length-1?`<a href="#post-${ls[i+1].id}">${t.next} →</a>`:""}</p>` : "";
-    const keys = Array.from(new Set((p.refs||[]).concat(keysIn(c))));
-    const meta = co ? `<a href="#course-${co.id}">${esc((co[lang]||co.en).title)}</a>${p.date?" · "+fmt(p.date):""}` : `<span class="tag">${t_(p.cat)}</span>${p.date?" · "+fmt(p.date):""}`;
-    v.innerHTML = `<p class="meta" style="margin-top:32px">${meta}</p><h1 style="margin-top:8px">${esc(co?short(c.title):c.title)}</h1><article>${c.body.map(x=>x.startsWith("EQ:")?`<div class="eq">${esc(x.slice(3))}</div>`:x.startsWith("H:")?`<h2>${esc(x.slice(2))}</h2>`:`<p>${cite(tint(bold(esc(x))))}</p>`).join("")}</article>${keys.length?`<h2 class="sec">${t.refs}</h2>${refList(keys)}`:""}${cn}<a class="back" href="#${co?"course-"+co.id:p.cat}">${t.back}</a>`;
+    v.innerHTML = `<p class="meta" style="margin-top:32px"><span class="tag">${t_(p.cat)}</span> · ${fmt(p.date)}</p><h1 style="margin-top:8px">${esc(c.title)}</h1><article>${c.body.map(x=>x.startsWith("EQ:")?`<div class="eq">${esc(x.slice(3))}</div>`:x.startsWith("H:")?`<h2>${esc(x.slice(2))}</h2>`:`<p>${esc(x)}</p>`).join("")}</article><a class="back" href="#${p.cat}">${t.back}</a>`;
     window.scrollTo(0,0);
   } else if(h==="contact"){
-    v.innerHTML = `<h1>${t.contactTitle}</h1><article><p>${t.contactText}</p><p><a class="btn" href="mailto:${EMAIL1}">${EMAIL1}</a></p><p><a class="btn alt" href="mailto:${EMAIL2}">${EMAIL2}</a></p><h2>${t.links}</h2><ul class="clean"><li><a href="${SITE}" target="_blank" rel="noopener">Google Sites</a></li><li><a href="${PUBS[1][1]}" target="_blank" rel="noopener">ResearchGate</a></li></ul></article>${back}`;
+    v.innerHTML = `<h1>${t.contactTitle}</h1><article><p>${t.contactText}</p><p><a class="btn" href="mailto:${EMAIL}">${EMAIL}</a></p><h2>${t.links}</h2><ul class="clean"><li><a href="${SITE}" target="_blank" rel="noopener">Google Sites</a></li><li><a href="${PUBS[1][1]}" target="_blank" rel="noopener">ResearchGate</a></li></ul></article>${back}`;
   } else {
-    v.innerHTML = `<section class="hero2"><img src="${PHOTO}" alt="Charles Abboang" width="120" height="120"><h1>Charles De Gaule<br>Abboang Aveved</h1><p class="meta">${t.role}</p><p class="lead">${esc(t.intro)}</p><a class="btn" href="#life">${t.readBlog}</a><a class="btn alt" href="#contact">${t.contactMe}</a></section><div class="grid">${t.cards.map(c=>`<a class="card" href="#${c[2]}"><h3>${c[0]}</h3><p>${c[1]}</p></a>`).join("")}</div><h2 style="margin-top:36px">${t.latest}</h2>${sorted(STAND()).slice(0,3).map(item).join("")}<a class="back" href="#blog">${t.all} →</a>`;
+    v.innerHTML = `<section class="hero2"><img src="${PHOTO}" alt="Charles Abboang" width="120" height="120"><h1>Charles De Gaule<br>Abboang Aveved</h1><p class="meta">${t.role}</p><p class="lead">${esc(t.intro)}</p><a class="btn" href="#life">${t.readBlog}</a><a class="btn alt" href="#contact">${t.contactMe}</a></section><div class="grid">${t.cards.map(c=>`<a class="card" href="#${c[2]}"><h3>${c[0]}</h3><p>${c[1]}</p></a>`).join("")}</div><h2 style="margin-top:36px">${t.latest}</h2>${POSTS.slice().sort((a,b)=>b.date.localeCompare(a.date)).slice(0,3).map(item).join("")}<a class="back" href="#blog">${t.all} →</a>`;
   }
   document.title = title;
   math();
