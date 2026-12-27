@@ -87,20 +87,20 @@ const PHOTO = "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBg
 const JOURNEY = [
  {d:"Sep. 2026 →",fr:["Diplôme postuniversitaire en mathématiques","ICTP, Trieste, Italie"],en:["Postgraduate Diploma in Mathematics","ICTP, Trieste, Italy"]},
  {d:"Fév. 2026",fr:["1er prix, AIMS Innovation Week","MathClair : un tuteur de maths vocal piloté par l’IA"],en:["1st Prize, AIMS Innovation Week","MathClair: a voice-interactive AI maths tutor"]},
- {d:"2026",fr:["Article publié : Torse-forming vector fields and normalized null hypersurfaces","International Journal of Maps in Mathematics, 9(1), 160–180"],en:["Published article: Torse-forming vector fields and normalized null hypersurfaces","International Journal of Maps in Mathematics, 9(1), 160–180"]},
- {d:"2025 – 2026",fr:["Master en sciences fondamentales (mathématiques)","AIMS Cameroun, Limbé · Essai : Opérateurs différentiels géométriques et changements de métrique"],en:["MSc in Fundamental Sciences (Mathematics)","AIMS Cameroon, Limbe · Essay: Geometric Differential Operators and Changes of Metric"]},
- {d:"2023 – 2025",fr:["Master en algèbre et géométrie","Université de Maroua · Mémoire : Champs torse-forming sur les hypersurfaces lightlike"],en:["Master’s Degree in Algebra and Geometry","University of Maroua · Thesis: Torse-Forming Vector Fields on Lightlike Hypersurfaces"]},
+ {d:"2026",url:"https://simadp.com/journalmim/article/view/429",fr:["Article publié : Torse-forming vector fields and normalized null hypersurfaces","International Journal of Maps in Mathematics, 9(1), 160–180"],en:["Published article: Torse-forming vector fields and normalized null hypersurfaces","International Journal of Maps in Mathematics, 9(1), 160–180"]},
+ {d:"2025 – 2026",url:"https://www.researchgate.net/publication/414502810",fr:["Master en sciences fondamentales (mathématiques)","AIMS Cameroun, Limbé · Essai : Opérateurs différentiels géométriques et changements de métrique"],en:["MSc in Fundamental Sciences (Mathematics)","AIMS Cameroon, Limbe · Essay: Geometric Differential Operators and Changes of Metric"]},
+ {d:"2023 – 2025",url:"https://www.researchgate.net/publication/414471578",fr:["Master en algèbre et géométrie","Université de Maroua · Mémoire : Champs torse-forming sur les hypersurfaces lightlike"],en:["Master’s Degree in Algebra and Geometry","University of Maroua · Thesis: Torse-Forming Vector Fields on Lightlike Hypersurfaces"]},
  {d:"2020 – 2023",fr:["Licence en mathématiques appliquées","Université de Maroua, Cameroun"],en:["BSc in Applied Mathematics","University of Maroua, Cameroon"]},
  {d:"2020",fr:["Baccalauréat scientifique (Bac C)","Lycée de Bascheo, Cameroun"],en:["Baccalauréat SM (Bac C)","Lycée de Bascheo, Cameroon"]}
 ];
 const UI = {
  fr:{nav:{home:"Accueil",life:"Ma vie à Trieste",maths:"Maths",about:"À propos",journey:"Parcours",research:"Recherche",blog:"Blog",contact:"Contact"},
   role:"Mathématicien · Ma vie à Trieste et maths universitaires",
-  intro:"Étudiant en mathématiques à l’ICTP (Trieste). Ici, je raconte ma vie en Italie et je publie des notes de maths de niveau universitaire.",
+  intro:"Étudiant en mathématiques à l’ICTP (Trieste). Ici, je raconte ma vie en Italie et je publie des notes de maths de niveau universitaire, avec preuves.",
   readBlog:"Lire les articles",contactMe:"Me contacter",latest:"Derniers articles",all:"Tous les articles",back:"← Retour",
-  cards:[["Ma vie à Trieste","Récits d’un étudiant international à l’ICTP.","life"],["Maths","Notes de niveau universitaire.","maths"],["Recherche","Géométrie différentielle et publications.","research"],["Poèmes","Poèmes d’un Univers Lightlike.","poems"]],
+  cards:[["Ma vie à Trieste","Récits d’un étudiant international à l’ICTP.","life"],["Maths","Notes de niveau universitaire, avec preuves.","maths"],["Recherche","Géométrie différentielle et publications.","research"],["Poèmes","Poèmes d’un Univers Lightlike.","poems"]],
   aboutTitle:"À propos",
-  aboutBody:["Je suis Charles De Gaule Abboang Aveved, mathématicien camerounais. J’ai étudié à l’Université de Maroua puis à AIMS Cameroun, et je suis le pre-PhD Diploma program en mathématiques à l’ICTP, à Trieste.","Mes thèmes : géométrie différentielle, analyse géométrique, variétés lorentziennes et semi-riemanniennes, courbure, mathématiques appliquées et calcul scientifique.","J’ai fait partir de l'equipe qui a créé MathClair, un tuteur de mathématiques vocal piloté par l’IA, pour aider les élèves du secondaire à apprendre à la maison. Il a reçu le 1er prix de l’AIMS Innovation Week 2026.","Langues : français (natif), anglais (professionnel)."],
+  aboutBody:["Je suis Charles De Gaule Abboang Aveved, mathématicien camerounais. J’ai étudié à l’Université de Maroua puis à AIMS Cameroun, et je suis le diplôme postuniversitaire de mathématiques à l’ICTP, à Trieste.","Mes thèmes : géométrie différentielle, analyse géométrique, variétés lorentziennes et semi-riemanniennes, courbure, mathématiques appliquées et calcul scientifique.","J’ai créé MathClair, un tuteur de mathématiques vocal piloté par l’IA, pour aider les élèves du secondaire à apprendre à la maison. Il a reçu le 1er prix de l’AIMS Innovation Week 2026.","Langues : français (natif), anglais (professionnel)."],
   journeyTitle:"Mon parcours",
   researchTitle:"Recherche",interests:"Centres d’intérêt",
   interestList:["Géométrie différentielle et analyse géométrique","Variétés lorentziennes et semi-riemanniennes","Sous-variétés lightlike (nulles)","Champs torse-forming, solitons de Ricci, courbure","Opérateurs différentiels géométriques"],
@@ -110,7 +110,7 @@ const UI = {
   links:"Liens",foot:"© 2026 Charles Abboang. Tous droits réservés."},
  en:{nav:{home:"Home",life:"My Life in Trieste",maths:"Maths",about:"About",journey:"Journey",research:"Research",blog:"Blog",contact:"Contact"},
   role:"Mathematician · My Life in Trieste & University Maths",
-  intro:"Mathematics student at ICTP (Trieste). Here I write about my life in Italy and publish university-level maths notes, with some proofs.",
+  intro:"Mathematics student at ICTP (Trieste). Here I write about my life in Italy and publish university-level maths notes, with proofs.",
   readBlog:"Read the posts",contactMe:"Contact me",latest:"Latest posts",all:"All posts",back:"← Back",
   cards:[["My Life in Trieste","Stories from an international student at ICTP.","life"],["Maths","University-level notes, with proofs.","maths"],["Research","Differential geometry and publications.","research"],["Poems","Poems from a Lightlike Universe.","poems"]],
   aboutTitle:"About",
@@ -150,7 +150,7 @@ function render(){
   if(h==="about"){
     v.innerHTML = `<h1>${t.aboutTitle}</h1><article>${t.aboutBody.map(p=>`<p>${esc(p)}</p>`).join("")}</article>${back}`;
   } else if(h==="journey"){
-    v.innerHTML = `<h1>${t.journeyTitle}</h1><ol class="tl">${JOURNEY.map(j=>`<li><span class="meta">${j.d}</span><strong>${esc(j[lang][0])}</strong><br><span style="color:var(--muted)">${esc(j[lang][1])}</span></li>`).join("")}</ol>${back}`;
+    v.innerHTML = `<h1>${t.journeyTitle}</h1><ol class="tl">${JOURNEY.map(j=>`<li><span class="meta">${j.d}</span><strong>${j.url?`<a href="${j.url}" target="_blank" rel="noopener">${esc(j[lang][0])}</a>`:esc(j[lang][0])}</strong><br><span style="color:var(--muted)">${esc(j[lang][1])}</span>${j.url?`<br><a href="${j.url}" target="_blank" rel="noopener">${lang==="fr"?"Voir le travail":"View work"} ↗</a>`:""}</li>`).join("")}</ol>${back}`;
   } else if(h==="research"){
     v.innerHTML = `<h1>${t.researchTitle}</h1><article><h2>${t.interests}</h2><ul class="clean">${t.interestList.map(i=>`<li>${esc(i)}</li>`).join("")}</ul>${t.summaries.map(s=>`<h2>${esc(s[0])}</h2><p>${esc(s[1])}</p>`).join("")}<h2>${t.pubs}</h2><ul class="clean">${PUBS.map(p=>`<li><a href="${p[1]}" target="_blank" rel="noopener">${esc(p[0])}</a></li>`).join("")}</ul></article>${back}`;
   } else if(h==="poems"){
