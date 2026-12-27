@@ -150,7 +150,7 @@ function render(){
   if(h==="about"){
     v.innerHTML = `<h1>${t.aboutTitle}</h1><article>${t.aboutBody.map(p=>`<p>${esc(p)}</p>`).join("")}</article>${back}`;
   } else if(h==="journey"){
-    v.innerHTML = `<h1>${t.journeyTitle}</h1><ol class="tl">${JOURNEY.map(j=>`<li><span class="meta">${j.d}</span><strong>${j.url?`<a href="${j.url}" target="_blank" rel="noopener">${esc(j[lang][0])}</a>`:esc(j[lang][0])}</strong><br><span style="color:var(--muted)">${esc(j[lang][1])}</span>${j.url?`<br><a href="${j.url}" target="_blank" rel="noopener">${lang==="fr"?"Voir le travail":"View work"} ↗</a>`:""}</li>`).join("")}</ol>${back}`;
+    v.innerHTML = `<h1>${t.journeyTitle}</h1><ol class="tl">${JOURNEY.map(j=>`<li><span class="meta">${j.d}</span><strong>${esc(j[lang][0])}</strong><br><span style="color:var(--muted)">${esc(j[lang][1])}</span>${j.url?` <a href="${j.url}" target="_blank" rel="noopener">${lang==="fr"?"Voir le travail":"View work"} ↗</a>`:""}</li>`).join("")}</ol>${back}`;
   } else if(h==="research"){
     v.innerHTML = `<h1>${t.researchTitle}</h1><article><h2>${t.interests}</h2><ul class="clean">${t.interestList.map(i=>`<li>${esc(i)}</li>`).join("")}</ul>${t.summaries.map(s=>`<h2>${esc(s[0])}</h2><p>${esc(s[1])}</p>`).join("")}<h2>${t.pubs}</h2><ul class="clean">${PUBS.map(p=>`<li><a href="${p[1]}" target="_blank" rel="noopener">${esc(p[0])}</a></li>`).join("")}</ul></article>${back}`;
   } else if(h==="poems"){
